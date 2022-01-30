@@ -1,8 +1,19 @@
 # Wireless Temperature Monitor Wiki
 
-## Overview
+## Introduction
 
 Wireless temperature monitoring via DS18B20 thermistor, ESP8266/ESP32 with Google Sheets and Google Apps Script.
+
+![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
+
+
+## Rapid Development Prototypes
+
+### Prototype V1: ESP8266 Development Board
+
+### Prototype V2: ESP32 Development Board
+
+### Prototype V3: Future Development
 
 
 ## Documentation
