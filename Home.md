@@ -4,16 +4,9 @@
 
 ### Overview
 
-Wireless temperature monitoring via DS18B20 thermistor, ESP8266/ESP32 with Google Sheets and Google Apps Script.
+This wiki summarises a wireless temperature monitoring project using ESP8266 and ESP32 development boards, a DS18B20 thermistor and an ePaper module with Google Sheets and Google Apps Script.
 
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
-
-
-### Documentation
-
-This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on the intention to publish the project work under the **MIT Licence**.
-
-While this wiki summarises the project the complete original project documentation is available in Adobe PDF format at the end of this page under **[References](https://github.com/bizkiwi/wireless-temp-monitor/wiki#references)**.
 
 
 ## Rapid Development Prototypes
@@ -75,5 +68,9 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 
 ## References
+
+This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
+
+While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
 
 **Julian, Stephen (30/11/2018). [Project Report for a Wireless Temperature Monitoring Device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
