@@ -56,7 +56,12 @@ Uploading of sensor and status data to Google Sheets and subsequent retrieval of
 
 ### Data Visualisation
 
+A bar graph may be less misleading than a line graph. This is because line graphs can conceal missing data whereas bar graphs with gaps in data are seen more easily.
+
 ![Simple Data Logging Bar chart in Google Sheets](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/simple-data-logging-barchart-in-google-sheets.jpg)
+
+With consideration for making improvements to data visualisation, a graph with a horizontal baseline can indicate where a normal or desired data value lies. Any sensor value plotted above the horizontal baseline (pictured below) can be considered to be high and likewise values plotted below the line are low. 
+A further introduction of an additional horizontal line above the normal can indicate the cutoff for the acceptable normal-to-high range. Likewise a third horizontal line below the normal can indicate the cutoff for the acceptable low-to-normal range.
 
 
 ### Security Considerations
