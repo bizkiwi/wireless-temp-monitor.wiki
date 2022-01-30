@@ -71,4 +71,4 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 ## References
 
-Julian, Stephen (30/11/2018). _Project report for a wireless temperature monitoring device._](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
+Julian, Stephen (30/11/2018). [Project report for a wireless temperature monitoring device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
