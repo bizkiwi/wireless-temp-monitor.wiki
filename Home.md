@@ -30,16 +30,33 @@ Wireless Temperature Monitor in the form of a Wemos ESP32 Development Board with
 
 ### Serverless Services
 
+An internet-connected device can communicate with a web server or a Cloud service such as Google Sheets. The ability to reliably and securely communicate directly with a third-party Cloud service such as Google Sheets can eliminate the costs of maintaining and securing a dedicated web server.
+
+
 ### Google Sheets
 
-data-logging-in-google-sheets.jpg
+![Wireless Temperature Monitor Data Logging in Google Sheets](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/data-logging-in-google-sheets.jpg)
 
 
 ### Google Apps Script
 
+Uploading of sensor and status data to Google Sheets and subsequent retrieval of date/time and latest device configuration settings required programming in Google Apps Script Editor in the Cloud.
+The full source code developed in Google Apps Script Editor for this project can be found in Appendix C.
+
+
 ### Data Visualisation
 
+![Simple Data Logging Bar chart in Google Sheets](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/simple-data-logging-barchart-in-google-sheets.jpg)
+
+
 ### Security Considerations
+
+**Packet Interception (POST vs GET)**
+Data tokens encoded in the form of **GET parameters** appended to a URL string can be intercepted and logged by routers and/or packet sniffing hardware and software located between the device and a cloud service or server. By instead encoding data tokens as **POST parameters** data interception is more difficult, particularly with an encrypted connection.
+
+**Cryptographic Functions (ESP32 vs ESP8266)**
+End to end encrypted data connections with a cloud service or server assists to mitigate risk of Man-In-The-Middle (MITM) attacks by hackers.
+The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
 
 ## Documentation
