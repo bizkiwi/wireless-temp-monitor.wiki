@@ -9,7 +9,7 @@ Wireless temperature monitoring via DS18B20 thermistor, ESP8266/ESP32 with Googl
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
-### Detailed Documentation
+### Documentation
 
 This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on the intention to publish the project work under the **MIT Licence**.
 
@@ -50,7 +50,8 @@ An internet-connected device can communicate with a web server or a Cloud servic
 ### Google Apps Script
 
 Uploading of sensor and status data to Google Sheets and subsequent retrieval of date/time and latest device configuration settings required programming in Google Apps Script Editor in the Cloud.
-The full source code developed in Google Apps Script Editor for this project can be found in Appendix C.
+
+![View of Google Apps Script Editor Accessible from Google Sheets](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/view-of-google-apps-script-editor-accessible-from-google-sheets.jpg)
 
 
 ### Data Visualisation
@@ -68,8 +69,6 @@ End to end encrypted data connections with a cloud service or server assists to 
 The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
 
-## Project Documentation
-
-
+## References
 
 **[Project Report](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
