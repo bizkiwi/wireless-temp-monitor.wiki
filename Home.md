@@ -32,6 +32,9 @@ Wireless Temperature Monitor in the form of a Wemos ESP32 Development Board with
 
 ### Google Sheets
 
+data-logging-in-google-sheets.jpg
+
+
 ### Google Apps Script
 
 ### Data Visualisation
