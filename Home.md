@@ -73,4 +73,4 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-**Julian, Stephen (30/11/2018). [Project Report for a Wireless Temperature Monitoring Device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
+**Julian, Stephen (30/11/2018). [Wireless Temperature Monitoring Device - MG6024 Project Final Report](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
