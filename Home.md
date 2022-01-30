@@ -69,8 +69,8 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 ## References
 
-This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
+This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
-While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
+**While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
 **Julian, Stephen (30/11/2018). [Project Report for a Wireless Temperature Monitoring Device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
