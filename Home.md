@@ -59,6 +59,8 @@ End to end encrypted data connections with a cloud service or server assists to 
 The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
 
-## Documentation
+## Project Documentation
+
+
 
 **[Project Report](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
