@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This wiki summarises a wireless temperature monitoring project using ESP8266 and ESP32 development boards, a DS18B20 thermistor and an ePaper module with Google Sheets and Google Apps Script.
+This wiki summarises a wireless temperature monitoring project using a **Waveshare ESP8266 ePaper Development Board**, a **Wemos ESP32 Development Board**, a **DS18B20 Thermistor** and a **Waveshare ePaper Module** with **Google Sheets** and **Google Apps Script**.
 
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
