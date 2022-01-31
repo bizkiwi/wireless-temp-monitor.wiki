@@ -21,7 +21,7 @@ Wireless Temperature Monitor in the form of a **Wemos ESP32 Development Board** 
 ![Wireless Temperature Monitor Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wemos-esp32-development-board-with-waveshare-epaper-module-and-ds18b20-temperature-sensor.jpg)
 
 
-## Prototype V3: Future Development
+## Prototype V3: ESP32 with Custom PCB
 
 
 ## Cloud Services
