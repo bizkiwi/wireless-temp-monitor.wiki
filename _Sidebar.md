@@ -16,7 +16,7 @@
 
 ## [Features Wish List    ](#features-wish-list) ##
 
-## [Change Log    ](#change-log) ##
+## [Changes Log    ](#changes-log) ##
 
 ## [Parts List    ](#parts-list) ##
 
