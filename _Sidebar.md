@@ -2,9 +2,11 @@
 
 ## [Introduction](https://github.com/bizkiwi/wireless-temp-monitor/wiki#introduction)
 
-## [Timers Module](https://github.com/bizkiwi/mkappy-timers-and-guides/wiki#timers-module)
+## [Prototype V1: ESP8266 Development Board](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v1)
 
-## [Builds Module](https://github.com/bizkiwi/mkappy-timers-and-guides/wiki#builds-module)
+## [Builds Module](https://github.com/bizkiwi/wireless-temp-monitor/wiki#builds-module)
+
+## [Cloud Services](https://github.com/bizkiwi/wireless-temp-monitor/wiki#cloud-services)
 
 ## [Integrations](https://github.com/bizkiwi/wireless-temp-monitor/wiki#integrations)
 
