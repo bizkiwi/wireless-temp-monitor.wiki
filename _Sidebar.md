@@ -1,21 +1,25 @@
-## [Wireless Temperature Monitor](https://github.com/bizkiwi/wireless-temp-monitor/wiki/wireless-temperature-monitor/wiki)
+## [Wireless Temperature Monitor](https://github.com/bizkiwi/wireless-temp-monitor/wiki/#wireless-temperature-monitor)
 
-## [Introduction](https://github.com/bizkiwi/wireless-temp-monitor/wiki#introduction)
+## [Introduction    ](#introduction) ##
 
-## [Prototype V1: ESP8266 Development Board](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v1-esp8266-development-board)
+## [Methodology    ](#methodology) ##
 
-## [Prototype V2: ESP32 Development Board](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v2-esp32-development-board)
+## [Prototype V1: ESP8266 Development Board](#prototype-v1-esp8266-development-board)
 
-## [Prototype V3: ESP32 with Custom PCB](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v3-esp32-with-custom-pcb)
+## [Prototype V2: ESP32 Development Board](#prototype-v2-esp32-development-board)
 
-## [Cloud Services](https://github.com/bizkiwi/wireless-temp-monitor/wiki#cloud-services)
+## [Prototype V3: ESP32 with Custom PCB](#prototype-v3-esp32-with-custom-pcb)
 
-## [Integrations](https://github.com/bizkiwi/wireless-temp-monitor/wiki#integrations)
+## [Cloud Services    ](#cloud-services) ##
 
-## [Features Wish List / TODO](https://github.com/bizkiwi/wireless-temp-monitor/wiki#features-wish-list--todo)
+## [Integrations    ](#integrations) ##
 
-## [Change Log](https://github.com/bizkiwi/wireless-temp-monitor/wiki#change-log)
+## [Features Wish List    ](#features-wish-list) ##
 
-## [Getting Started](https://github.com/bizkiwi/wireless-temp-monitor/wiki#getting-started)
+## [Change Log    ](#change-log) ##
 
-## [References](https://github.com/bizkiwi/wireless-temp-monitor/wiki#references)
+## [Parts List    ](#parts-list) ##
+
+## [Getting Started    ](#getting-started) ##
+
+## [References    ](#references) ##
