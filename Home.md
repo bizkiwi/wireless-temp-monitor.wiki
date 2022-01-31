@@ -79,7 +79,7 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 
 ## Integrations
-Google Sheets via Google Apps Script in the Google Cloud.
+ESP8266 and ESP32 have been integrated with Google Sheets via Google Apps Script in the Google Cloud.
 
 
 ## Features Wish List
@@ -97,13 +97,19 @@ TBA
 ## Getting Started
 
 
+
 ## Testing
+Loose wires with temporary unfixed connections have the potential to decrease the reliability of a prototype. With wires instead soldered the device is less likely to develop intermittent faults as wires and their connections move around.
 
 
 ## Conclusion
+While the project would have benefited from more work put into PCB design for manufacture, the mostly programming focused work which was done has proven to be interesting and a valuable learning experience.
+Serverless, or mostly serverless, applications have the potential to provide highly affordable and scalable Cloud infrastructure for web and mobile applications.
+This project has also shown that with the ESP32 microcontroller sensor status data can be integrated with Cloud services in a relatively secure way.
 
 
 ## List of Figures
+N/A
 
 
 ## References
