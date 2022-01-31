@@ -2,7 +2,11 @@
 
 ## [Introduction    ](#introduction) ##
 
+## [Motivation    ](#motivation) ##
+
 ## [Requirements    ](#requirements) ##
+
+## [Research    ](#research) ##
 
 ## [Methodology    ](#methodology) ##
 
@@ -20,7 +24,7 @@
 
 ## [Changes Log    ](#changes-log) ##
 
-## [Parts List    ](#parts-list) ##
+## [Bill of Materials    ](#bill-of-materials-bom) ##
 
 ## [Getting Started    ](#getting-started) ##
 
@@ -28,4 +32,8 @@
 
 ## [Conclusion    ](#conclusion) ##
 
+## [List of Figures    ](#list of figures) ##
+
 ## [References    ](#references) ##
+
+## [Appendices    ](#appendices) ##
