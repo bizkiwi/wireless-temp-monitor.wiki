@@ -66,7 +66,13 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 ## Change Log
 
 
-## Features Wish List / TODO
+## Features Wish List
+
+
+## Parts List
+
+
+## Getting Started
 
 
 ## References
