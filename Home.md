@@ -79,15 +79,19 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 
 ## Integrations
+Google Sheets via Google Apps Script in the Google Cloud.
 
 
 ## Features Wish List
+TBA
 
 
 ## Changes Log
+N/A
 
 
 ## Bill of Materials (BOM)
+TBA
 
 
 ## Getting Started
