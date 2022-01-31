@@ -7,6 +7,9 @@ This wiki summarises a wireless temperature monitoring project using a **Wavesha
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
+## Methodology
+
+
 ## Prototype V1: ESP8266 Development Board
 
 Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**.
