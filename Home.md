@@ -7,6 +7,9 @@ This wiki summarises a wireless temperature monitoring project using a **Wavesha
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
+## Requirements
+
+
 ## Methodology
 
 
@@ -56,7 +59,7 @@ With consideration for making improvements to data visualisation, a graph with a
 A further introduction of an additional horizontal line above the normal can indicate the cutoff for the acceptable normal-to-high range. Likewise a third horizontal line below the normal can indicate the cutoff for the acceptable low-to-normal range.
 
 
-### Security Considerations
+### Security
 
 **Packet Interception (POST vs GET)**
 Data tokens encoded in the form of **GET parameters** appended to a URL string can be intercepted and logged by routers and/or packet sniffing hardware and software located between the device and a cloud service or server. By instead encoding data tokens as **POST parameters** data interception is more difficult, particularly with an encrypted connection.
@@ -79,6 +82,12 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 
 
 ## Getting Started
+
+
+## Testing
+
+
+## Conclusion
 
 
 ## References
