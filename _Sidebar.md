@@ -6,7 +6,7 @@
 
 ## [Prototype V2: ESP32 Development Board](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v2-esp32-development-board)
 
-## [Prototype V3: ESP8266 Development Board](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v2-esp32-development-board)
+## [Prototype V3: ESP32 with Custom PCB](https://github.com/bizkiwi/wireless-temp-monitor/wiki#prototype-v3-esp32-with-custom-pcb)
 
 ## [Cloud Services](https://github.com/bizkiwi/wireless-temp-monitor/wiki#cloud-services)
 
