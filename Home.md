@@ -19,12 +19,31 @@ Information and content for this report was gathered from photographs, diagrams 
 
 
 ## Methodology
-An Agile approach to rapid prototyping was adopted to build a series of prototypes with each device improving incrementally on the previous one.
+An Agile approach adopted to build a series of prototypes with each device improving incrementally on the previous one.
+Through use of Agile-type iterative and incremental development rapid prototyping techniques support was gradually added for bringing-up new features and functions and their related hardware components.
+
+**A development sequence and schedule for adding support of new device features was as follows:**
+1. WiFi connectivity
+2. DS18B20 Temperature Sensor
+3. ePaper Module
+4. Google Sheets (POST)
+5. Google Sheets (JSON)
+6. Real-time Clock (RTC)
+7. EEPROM datalogging
 
 
 ## Prototype V1: ESP8266 Development Board
 
-Prototype V1 is a prototype for a Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**.
+Prototype V1 is a prototype for a Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**. This ESP8266 ePaper Driver Development Board was purchased from Waveshare which is the same company the ePaper displays and modules used in this project came from.
+The board together with the DS18B20 Temperature Sensors and the 1.5inch (or 2.13inch) ePaper displays were put together to make Prototype V1 which then served as a learning vehicle for development of features, functions and microcontroller firmware using C language.
+
+**Prototype V1 included the following libraries, features and functionality:**
+1. One-wire protocol and DS18B20 temperature sensor
+2. SPI and ePaper display
+3. DS18B20 temperature sensor libraries and functionality
+4. WiFi and httpsredirect libraries and Google Sheets connectivity
+
+The ESP8266 ePaper Driver Development Board schematics are available as Open Source Hardware which can provide a basis for the addition of hardware support for ePaper modules to the final custom PCB.
 
 ![Wireless Temperature Monitor Waveshare ESP8266 ePaper Development Board with DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/waveshare-esp8266-epaper-development-board-with-ds18b20-temperature-sensor.jpg)
 
@@ -34,6 +53,23 @@ Prototype V1 is a prototype for a Wireless Temperature Monitor in the form of an
 Wireless Temperature Monitor in the form of a **Wemos ESP32 Development Board** with **Waveshare ePaper Module** and **DS18B20 Temperature Sensor**.
 
 ![Wireless Temperature Monitor Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wemos-esp32-development-board-with-waveshare-epaper-module-and-ds18b20-temperature-sensor.jpg)
+
+Prototype V2 was assembled from a Wemos ESP32 Development Board, DS18B20 Temperature Sensors and ePaper Modules (1.54in and 2.13in) with
+driver circuitry. Microcontroller firmware from Prototype V1 was modified and improved upon.
+
+**Outcomes from Prototype V2 include the following:**
+1. Transitioned to WiFiClientSecure.h for secure port 403 connectivity.
+2. Transitioned to httpsredirect version 2 for secure data exchange with Google Sheets. (httpsredirect version 2 was not supported by ESP8266).
+
+**Third Party Firmware Libraries:**
+Library Header (Description)
+WiFiClientSecure.h (WiFi connectivity)
+HTTPSRedirect.h (Google Sheets connectivity)
+ArduinoJson.h (Parsing of return string from server)
+OneWire.h (One-wire protocol interface driver for temperature sensor)
+DallasTemperature.h (Software library for DS18B20 temperature sensor)
+SPI.h (SPI interface driver for ePaper module)
+epd1in54.h (Software library for 1.54inch 200x200 pixel ePaper module)
 
 
 ## Prototype V3: ESP32 with Custom PCB
