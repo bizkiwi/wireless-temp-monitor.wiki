@@ -62,14 +62,14 @@ driver circuitry. Microcontroller firmware from Prototype V1 was modified and im
 2. Transitioned to httpsredirect version 2 for secure data exchange with Google Sheets. (httpsredirect version 2 was not supported by ESP8266).
 
 **Third Party Firmware Libraries:**
-Library Header (Description).
-WiFiClientSecure.h (WiFi connectivity).
-HTTPSRedirect.h (Google Sheets connectivity).
-ArduinoJson.h (Parsing of return string from server).
-OneWire.h (One-wire protocol interface driver for temperature sensor).
-DallasTemperature.h (Software library for DS18B20 temperature sensor).
-SPI.h (SPI interface driver for ePaper module).
-epd1in54.h (Software library for 1.54inch 200x200 pixel ePaper module).
+1. Library Header (Description).
+2. WiFiClientSecure.h (WiFi connectivity).
+3. HTTPSRedirect.h (Google Sheets connectivity).
+4. ArduinoJson.h (Parsing of return string from server).
+5. OneWire.h (One-wire protocol interface driver for temperature sensor).
+6. DallasTemperature.h (Software library for DS18B20 temperature sensor).
+7. SPI.h (SPI interface driver for ePaper module).
+8. epd1in54.h (Software library for 1.54inch 200x200 pixel ePaper module).
 
 
 ## Prototype V3: ESP32 with Custom PCB
