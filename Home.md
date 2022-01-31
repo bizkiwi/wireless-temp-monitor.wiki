@@ -2,30 +2,26 @@
 
 ## Introduction
 
-### Overview
-
 This wiki summarises a wireless temperature monitoring project using ESP8266 and ESP32 development boards, a DS18B20 thermistor and an ePaper module with Google Sheets and Google Apps Script.
 
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
-## Rapid Development Prototypes
-
-### Prototype V1: ESP8266 ePaper Development Board
+## Prototype V1: ESP8266 ePaper Development Board
 
 Wireless Temperature Monitor in the form of an ESP8266 ePaper Development Board with DS18B20 Temperature Sensor.
 
 ![Wireless Temperature Monitor Waveshare ESP8266 ePaper Development Board with DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/waveshare-esp8266-epaper-development-board-with-ds18b20-temperature-sensor.jpg)
 
 
-### Prototype V2: ESP32 Development Board
+## Prototype V2: ESP32 Development Board
 
 Wireless Temperature Monitor in the form of a Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor.
 
 ![Wireless Temperature Monitor Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wemos-esp32-development-board-with-waveshare-epaper-module-and-ds18b20-temperature-sensor.jpg)
 
 
-### Prototype V3: Future Development
+## Prototype V3: Future Development
 
 
 ## Cloud Services
@@ -67,9 +63,15 @@ End to end encrypted data connections with a cloud service or server assists to 
 The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
 
+## Change Log
+
+
+## Features Wish List / TODO
+
+
 ## References
 
-This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
+This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
