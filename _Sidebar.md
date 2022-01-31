@@ -2,6 +2,8 @@
 
 ## [Introduction    ](#introduction) ##
 
+## [Requirements    ](#requirements) ##
+
 ## [Methodology    ](#methodology) ##
 
 ## [Prototype V1: ESP8266 Development Board](#prototype-v1-esp8266-development-board)
