@@ -1,27 +1,30 @@
 # Wireless Temperature Monitor Wiki
 
 ## Introduction
-
-This wiki summarises a wireless temperature monitoring project using a **Waveshare ESP8266 ePaper Development Board**, a **Wemos ESP32 Development Board**, a **DS18B20 Thermistor** and a **Waveshare ePaper Module** with **Google Sheets** and **Google Apps Script**.
+This wiki summarises a wireless temperature monitoring project using a **Waveshare ESP8266 ePaper Development Board** and a **Wemos ESP32 Development Board**, a **DS18B20 Thermistor** and a **Waveshare ePaper Module**. Data connectivity is via WiFi interfacing with **Google Sheets** and **Google Apps Script** in the Cloud
 
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
 ## Motivation
+The hospitality industry has an ongoing need to monitor conditions of environments in which perishable goods are stored and prepared. Should a freezer door be left ajar it is possible the entire contents may need to be wasted in order to maintain food safety standards.
 
 
 ## Requirements
+The objective of this project was to build a small and lightweight temperature sensor device with low current draw and thus longer battery life and easy methods for recharging. The device should operate wirelessly transmitting the ambient temperature to a web server host. 
 
 
 ## Research
+Information and content for this report was gathered from photographs, diagrams and screenshots taken during the project, content sourced from Internet websites and interviews of staff at a Quick Service Restaurant (QSR). 
 
 
 ## Methodology
+An Agile approach to rapid prototyping was adopted to build a series of prototypes with each device improving incrementally on the previous one.
 
 
 ## Prototype V1: ESP8266 Development Board
 
-Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**.
+Prototype V1 is a prototype for a Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**.
 
 ![Wireless Temperature Monitor Waveshare ESP8266 ePaper Development Board with DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/waveshare-esp8266-epaper-development-board-with-ds18b20-temperature-sensor.jpg)
 
