@@ -7,7 +7,13 @@ This wiki summarises a wireless temperature monitoring project using a **Wavesha
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
 
+## Motivation
+
+
 ## Requirements
+
+
+## Research
 
 
 ## Methodology
@@ -78,7 +84,7 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 ## Changes Log
 
 
-## Parts List
+## Bill of Materials (BOM)
 
 
 ## Getting Started
@@ -90,6 +96,9 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 ## Conclusion
 
 
+## List of Figures
+
+
 ## References
 
 This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
@@ -97,3 +106,6 @@ This project was originally completed by **Stephen Julian** as part of his **New
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
 **Julian, Stephen (30/11/2018). [Wireless Temperature Monitoring Device - MG6024 Project Report](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
+
+
+## Appendices
