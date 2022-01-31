@@ -1,4 +1,4 @@
-## [Wireless Temperature Monitor](https://github.com/bizkiwi/wireless-temp-monitor/wiki/#wireless-temperature-monitor)
+## [Wireless Temperature Monitor](https://github.com/bizkiwi/wireless-temp-monitor/wiki/#wireless-temp-monitor)
 
 ## [Introduction    ](#introduction) ##
 
