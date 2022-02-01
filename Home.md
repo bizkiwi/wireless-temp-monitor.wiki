@@ -100,16 +100,15 @@ A bar graph may be less misleading than a line graph. This is because line graph
 
 ![Simple Data Logging Bar chart in Google Sheets](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/simple-data-logging-barchart-in-google-sheets.jpg)
 
-With consideration for making improvements to data visualisation, a graph with a horizontal baseline can indicate where a normal or desired data value lies. Any sensor value plotted above the horizontal baseline (pictured below) can be considered to be high and likewise values plotted below the line are low. 
-A further introduction of an additional horizontal line above the normal can indicate the cutoff for the acceptable normal-to-high range. Likewise a third horizontal line below the normal can indicate the cutoff for the acceptable low-to-normal range.
+With consideration for making improvements to data visualisation, a graph with a horizontal baseline can indicate where a normal or desired data value lies. Any sensor value plotted above the horizontal baseline (pictured below) can be considered to be high and likewise values plotted below the line are low. A further introduction of an additional horizontal line above the normal can indicate the cut-off for the acceptable normal-to-high range. Likewise a third horizontal line below the normal can indicate the cut-off for the acceptable low-to-normal range.
 
 
 ### Security
 
-**Packet Interception (POST vs GET)**
+#### Packet Interception (POST vs GET) ####
 Data tokens encoded in the form of **GET parameters** appended to a URL string can be intercepted and logged by routers and/or packet sniffing hardware and software located between the device and a cloud service or server. By instead encoding data tokens as **POST parameters** data interception is more difficult, particularly with an encrypted connection.
 
-**Cryptographic Functions (ESP32 vs ESP8266)**
+#### Cryptographic Functions (ESP32 vs ESP8266) ####
 End to end encrypted data connections with a cloud service or server assists to mitigate risk of Man-In-The-Middle (MITM) attacks by hackers.
 The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
@@ -153,7 +152,7 @@ Sensor and status data is only as useful as much as it can be quickly and easily
 N/A
 
 
-## Bill of Materials (BOM)
+## Shopping List
 TBA
 
 
@@ -177,7 +176,9 @@ N/A
 
 ## References
 
-This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
+This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. 
+
+**This GitHub repository delivers on intentions to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
