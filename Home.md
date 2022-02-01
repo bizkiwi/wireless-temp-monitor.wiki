@@ -187,12 +187,12 @@ This project was originally completed by **Stephen Julian** as part of his **New
 ## Appendices
 
 ### Appendix A: ESP8266 Files
-####[ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp8266-files)
-####[Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
+#### [ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp8266-files)
+#### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
 
 ### Appendix B: ESP32 Files
-####[ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files)
-####[Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
+#### [ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files)
+#### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
 
 ### Appendix C: PCB Files
 #### [Gerber Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/pcb-files)
