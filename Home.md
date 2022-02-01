@@ -79,7 +79,7 @@ driver circuitry. Microcontroller firmware from Prototype V1 was modified and im
 
 ### Serverless Services
 
-An internet-connected device can communicate with a web server or a Cloud service such as Google Sheets. The ability to reliably and securely communicate directly with a third-party Cloud service such as Google Sheets can eliminate the costs of maintaining and securing a dedicated web server.
+An internet-connected device can communicate with a web server or a Cloud service such as Google Sheets. The ability to reliably and securely communicate directly with a third-party Cloud service such as Google Sheets can eliminate the costs of maintaining and securing a dedicated web server. 
 
 
 ### Google Sheets
@@ -119,7 +119,34 @@ ESP8266 and ESP32 have been integrated with Google Sheets via Google Apps Script
 
 
 ## Features Wish List
-TBA
+
+### WiFi Band Ranges
+The addition of the 5GHz band could greatly improve signal reliability in noisy environments.
+Although ESP32 does not currently support the 5GHz band Espressif has stated this feature will likely be included in an ESP32 successor MCU.
+
+### Real-Time Clock (RTC) 
+Inclusion of an accurate Real-time Clock (RTC) such as the DS3231 may be helpful for maintaining accurate data logging when server connectivity is
+unavailable. A separate power source for the RTC is optional.
+
+### Network Time Protocol (NTP) 
+Time synchronisation with atomic clock network time servers via Internet connection.
+
+### EEPROM 
+Local data storage in device non-volatile memory.
+
+### OpenSSL 
+OpenSSL certificate generation on the device for use in encrypting connections to a remote server.
+
+### Low Power and Sleep Modes 
+For ultra long battery life the addition of low power and sleep modes functionality ould be necessary.
+
+### Universal Unique ID (UUID) 
+The use of some form of Universal Unique Identifier (UUID) can be helpful for connected master
+devices or servers to explicitly identify a device as apart from a similar device.
+The challenge is to enable a device to uniquely identify itself without need for loading of custom firmware parameters or addition of cumbersome jumper switches. A method for this may involve hashing of a combination of the ESP32 MAC address, the device IP address and a one-time seeded pseudo-random variable. At first connection to a server or master device the hashed UUID may be collected and stored as a key for use in identifying the specific device during future connection sessions.
+
+### Data Visualisation 
+Sensor and status data is only as useful as much as it can be quickly and easily understood in such a way as it can be useful without contributing to a sense of overload and cognitive dissonance. Data visualisation techniques and technologies can be very helpful in this area
 
 
 ## Changes Log
