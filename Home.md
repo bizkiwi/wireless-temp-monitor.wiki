@@ -195,4 +195,4 @@ This project was originally completed by **Stephen Julian** as part of his **New
 #### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
 
 ### Appendix C: PCB Files
-#### [Gerber Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/pcb-files)
+#### [Gerber Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/pcb-files)
