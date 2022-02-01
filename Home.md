@@ -185,3 +185,11 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 
 ## Appendices
+
+### Appendix A: ESP8266 Prototype V1
+**ESP8266 Files**
+**Google Apps Script Files**
+
+### Appendix B: ESP32 Prototype V2
+**ESP32 Files**
+**Google Apps Script Files**
