@@ -20,15 +20,15 @@
 
 ## [Integrations    ](#integrations) ##
 
-## [Features Wish List    ](#features-wish-list) ##
+## [Wishing List    ](#wishing-list) ##
 
-## [Changes Log    ](#changes-log) ##
+## [Changes List    ](#changes-list) ##
 
-## [Bill of Materials    ](#bill-of-materials-bom) ##
+## [Shopping List    ](#shopping-list) ##
 
 ## [Getting Started    ](#getting-started) ##
 
-## [Testing    ](#testing) ##
+## [Testing List    ](#testing-list) ##
 
 ## [Conclusion    ](#conclusion) ##
 
