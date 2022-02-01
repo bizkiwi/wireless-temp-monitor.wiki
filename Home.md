@@ -117,7 +117,7 @@ The **ESP32 module features hardware cryptography functions** for enabling stron
 ESP8266 and ESP32 have been integrated with Google Sheets via Google Apps Script in the Google Cloud.
 
 
-## Features Wish List
+## Wishing List
 
 ### WiFi Band Ranges
 The addition of the 5GHz band could greatly improve signal reliability in noisy environments.
@@ -148,7 +148,7 @@ The challenge is to enable a device to uniquely identify itself without need for
 Sensor and status data is only as useful as much as it can be quickly and easily understood in such a way as it can be useful without contributing to a sense of overload and cognitive dissonance. Data visualisation techniques and technologies can be very helpful in this area
 
 
-## Changes Log
+## Changes List
 N/A
 
 
@@ -160,7 +160,7 @@ TBA
 
 
 
-## Testing
+## Testing List
 Loose wires with temporary unfixed connections have the potential to decrease the reliability of a prototype. With wires instead soldered the device is less likely to develop intermittent faults as wires and their connections move around.
 
 
