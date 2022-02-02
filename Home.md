@@ -188,10 +188,12 @@ N/A
 
 ### Appendix A: ESP8266 Files
 **_ESP8266 Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp8266-files**
+
 **_Google Apps Script Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files**
 
 ### Appendix B: ESP32 Files
 **_ESP32 Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files**
+
 **_Google Apps Script Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files**
 
 ### Appendix C: Gerber Files
