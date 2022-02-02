@@ -75,7 +75,7 @@ driver circuitry. Microcontroller firmware from Prototype V1 was modified and im
 ## Prototype V3: ESP32 with Custom PCB
 
 
-## Cloud Services
+## Cloud Services List
 
 ### Serverless Services
 
@@ -113,11 +113,11 @@ End to end encrypted data connections with a cloud service or server assists to 
 The **ESP32 module features hardware cryptography functions** for enabling strong encryption in device-to-server communications. Unlike the ESP32, the predated ESP8266 module does not feature these security capabilities.
 
 
-## Integrations
+## Integrations List
 ESP8266 and ESP32 have been integrated with Google Sheets via Google Apps Script in the Google Cloud.
 
 
-## Wishing List
+## Wish List
 
 ### WiFi Band Ranges
 The addition of the 5GHz band could greatly improve signal reliability in noisy environments.
@@ -156,7 +156,7 @@ N/A
 TBA
 
 
-## Getting Started
+## Starting List
 
 
 ## Testing List
@@ -169,7 +169,7 @@ Serverless, or mostly serverless, applications have the potential to provide hig
 This project has also shown that with the ESP32 microcontroller sensor status data can be integrated with Cloud services in a relatively secure way.
 
 
-## Figures List
+## Figures
 N/A
 
 
