@@ -16,23 +16,23 @@
 
 ## [Prototype V3: ESP32 with Custom PCB](#prototype-v3-esp32-with-custom-pcb)
 
-## [Cloud Services    ](#cloud-services) ##
+## [Cloud Services List    ](#cloud-services-list) ##
 
-## [Integrations    ](#integrations) ##
+## [Integrations List    ](#integrations-list) ##
 
-## [Wishing List    ](#wishing-list) ##
+## [Wish List    ](#wish-list) ##
 
 ## [Changes List    ](#changes-list) ##
 
 ## [Shopping List    ](#shopping-list) ##
 
-## [Getting Started    ](#getting-started) ##
+## [Starting List    ](#starting-list) ##
 
 ## [Testing List    ](#testing-list) ##
 
 ## [Conclusion    ](#conclusion) ##
 
-## [Figures List    ](#figures-list) ##
+## [Figures    ](#figures) ##
 
 ## [References    ](#references) ##
 
