@@ -1,7 +1,7 @@
 # Wireless Temperature Monitor Wiki
 
 ## Introduction
-This wiki summarises a wireless temperature monitoring project using a **Waveshare ESP8266 ePaper Development Board** and a **Wemos ESP32 Development Board**, a **DS18B20 Thermistor** and a **Waveshare ePaper Module**. Data connectivity is via WiFi interfacing with **Google Sheets** and **Google Apps Script** in the Cloud
+**This wiki summarises a wireless temperature monitoring project using a Waveshare ESP8266 ePaper Development Board and a Wemos ESP32 Development Board, a DS18B20 Thermistor and a Waveshare ePaper Module. Data connectivity is via WiFi interfacing with Google Sheets and Google Apps Script in the Cloud.**
 
 ![Wireless Temperature Monitor Block Diagram](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wireless-temperature-monitor-block-diagram.jpg)
 
@@ -22,14 +22,14 @@ Information and content for this report was gathered from photographs, diagrams 
 An Agile approach adopted to build a series of prototypes with each device improving incrementally on the previous one.
 Through use of Agile-type iterative and incremental development rapid prototyping techniques support was gradually added for bringing-up new features and functions and their related hardware components.
 
-**A development sequence and schedule for adding support of new device features was as follows:**
+**A development sequence and schedule for adding support of new device features was as follows:
 1. WiFi connectivity
 2. DS18B20 Temperature Sensor
 3. ePaper Module
 4. Google Sheets (POST)
 5. Google Sheets (JSON)
 6. Real-time Clock (RTC)
-7. EEPROM datalogging
+7. EEPROM datalogging**
 
 
 ## Prototype V1: ESP8266 Development Board
@@ -37,11 +37,11 @@ Through use of Agile-type iterative and incremental development rapid prototypin
 Prototype V1 is a prototype for a Wireless Temperature Monitor in the form of an **ESP8266 ePaper Development Board** with **DS18B20 Temperature Sensor**. This ESP8266 ePaper Driver Development Board was purchased from Waveshare which is the same company the ePaper displays and modules used in this project came from.
 The board together with the DS18B20 Temperature Sensors and the 1.5inch (or 2.13inch) ePaper displays were put together to make Prototype V1 which then served as a learning vehicle for development of features, functions and microcontroller firmware using C language.
 
-**Prototype V1 included the following libraries, features and functionality:**
+**Prototype V1 included the following libraries, features and functionality:
 1. One-wire protocol and DS18B20 temperature sensor
 2. SPI and ePaper display
 3. DS18B20 temperature sensor libraries and functionality
-4. WiFi and httpsredirect libraries and Google Sheets connectivity
+4. WiFi and httpsredirect libraries and Google Sheets connectivity88
 
 The ESP8266 ePaper Driver Development Board schematics are available as Open Source Hardware which can provide a basis for the addition of hardware support for ePaper modules to the final custom PCB.
 
@@ -50,18 +50,18 @@ The ESP8266 ePaper Driver Development Board schematics are available as Open Sou
 
 ## Prototype V2: ESP32 Development Board
 
-Wireless Temperature Monitor in the form of a **Wemos ESP32 Development Board** with **Waveshare ePaper Module** and **DS18B20 Temperature Sensor**.
+**Wireless Temperature Monitor in the form of a Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor.**
 
 ![Wireless Temperature Monitor Wemos ESP32 Development Board with Waveshare ePaper Module and DS18B20 Temperature Sensor](https://github.com/bizkiwi/wireless-temp-monitor/blob/main/docs/wemos-esp32-development-board-with-waveshare-epaper-module-and-ds18b20-temperature-sensor.jpg)
 
 Prototype V2 was assembled from a Wemos ESP32 Development Board, DS18B20 Temperature Sensors and ePaper Modules (1.54in and 2.13in) with
 driver circuitry. Microcontroller firmware from Prototype V1 was modified and improved upon.
 
-**Outcomes from Prototype V2 include the following:**
+**Outcomes from Prototype V2 include the following:
 1. Transitioned to WiFiClientSecure.h for secure port 403 connectivity.
-2. Transitioned to httpsredirect version 2 for secure data exchange with Google Sheets. (httpsredirect version 2 was not supported by ESP8266).
+2. Transitioned to httpsredirect version 2 for secure data exchange with Google Sheets. (httpsredirect version 2 was not supported by ESP8266).**
 
-**Third Party Firmware Libraries:**
+**Third Party Firmware Libraries:
 1. Library Header (Description).
 2. WiFiClientSecure.h (WiFi connectivity).
 3. HTTPSRedirect.h (Google Sheets connectivity).
@@ -69,7 +69,7 @@ driver circuitry. Microcontroller firmware from Prototype V1 was modified and im
 5. OneWire.h (One-wire protocol interface driver for temperature sensor).
 6. DallasTemperature.h (Software library for DS18B20 temperature sensor).
 7. SPI.h (SPI interface driver for ePaper module).
-8. epd1in54.h (Software library for 1.54inch 200x200 pixel ePaper module).
+8. epd1in54.h (Software library for 1.54inch 200x200 pixel ePaper module).**
 
 
 ## Prototype V3: ESP32 with Custom PCB
@@ -159,7 +159,6 @@ TBA
 ## Getting Started
 
 
-
 ## Testing List
 Loose wires with temporary unfixed connections have the potential to decrease the reliability of a prototype. With wires instead soldered the device is less likely to develop intermittent faults as wires and their connections move around.
 
@@ -170,13 +169,13 @@ Serverless, or mostly serverless, applications have the potential to provide hig
 This project has also shown that with the ESP32 microcontroller sensor status data can be integrated with Cloud services in a relatively secure way.
 
 
-## List of Figures
+## Figures List
 N/A
 
 
 ## References
 
-This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. 
+**This project was originally completed by Stephen Julian as part of his New Zealand Diploma of Engineering (Electronics) studies.**
 
 **This GitHub repository delivers on intentions to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
@@ -195,5 +194,14 @@ This project was originally completed by **Stephen Julian** as part of his **New
 #### [ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files)
 #### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
 
-### Appendix C: PCB Files
-#### [Gerber Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/pcb-files)
+### Appendix C: Gerber Files
+#### [Gerber Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/gerber-files)
+
+### Appendix D: BOM Files
+#### [BOM Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/bom-files)
+
+### Appendix E: Schematic Files
+#### [Schematic Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/schematic-files)
+
+### Appendix F: Pick and Place Files
+#### [Pick and Place Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/pickandplace-files)
