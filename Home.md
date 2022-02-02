@@ -187,21 +187,21 @@ N/A
 ## Appendices
 
 ### Appendix A: ESP8266 Files
-#### [ESP8266 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp8266-files)
-#### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
+**_ESP8266 Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp8266-files**
+**_Google Apps Script Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files**
 
 ### Appendix B: ESP32 Files
-#### [ESP32 Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files)
-#### [Google Apps Script Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files)
+**_ESP32 Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/esp32-files**
+**_Google Apps Script Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/google-apps-script-files**
 
 ### Appendix C: Gerber Files
-#### [Gerber Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/gerber-files)
+**_Gerber Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/gerber-files**
 
 ### Appendix D: BOM Files
-#### [BOM Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/bom-files)
+**_BOM Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/bom-files**
 
 ### Appendix E: Schematic Files
-#### [Schematic Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/schematic-files)
+**_Schematic Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/schematic-files**
 
 ### Appendix F: Pick and Place Files
-#### [Pick and Place Files](https://github.com/bizkiwi/wireless-temp-monitor/tree/main/pickandplace-files)
+**_Pick and Place Files._ Retrieved from https://github.com/bizkiwi/wireless-temp-monitor/tree/main/pickandplace-files**
